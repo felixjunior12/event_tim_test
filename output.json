@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1234,
+        "first_name": "John",
+        "last_name": "Doe",
+        "email": "john@example.com",
+        "signup_date": "2023-11-15T00:00:00+00:00",
+        "amount_spent": 250.5,
+        "country": "United States",
+        "loyalty_level": "Silver"
+    },
+    {
+        "id": 5678,
+        "first_name": "Jane",
+        "last_name": "Smith",
+        "email": "jane.smith@example.com",
+        "signup_date": "2023-10-20T00:00:00+00:00",
+        "amount_spent": 75.25,
+        "country": "Canada",
+        "loyalty_level": "Bronze"
+    },
+    {
+        "id": 7890,
+        "first_name": "Charlie",
+        "last_name": "Brown",
+        "email": "charlie@example.com",
+        "signup_date": "2023-11-30T00:00:00+00:00",
+        "amount_spent": 500.75,
+        "country": "Germany",
+        "loyalty_level": "Gold"
+    },
+    {
+        "id": 2468,
+        "first_name": "Diana",
+        "last_name": "Wilson",
+        "email": "diana@example.com",
+        "signup_date": "2023-08-15T00:00:00+00:00",
+        "amount_spent": 1200,
+        "country": "France",
+        "loyalty_level": "Gold"
+    },
+    {
+        "id": 1357,
+        "first_name": "Eve",
+        "last_name": "Davis",
+        "email": "eve@example.com",
+        "signup_date": "2023-12-10T00:00:00+00:00",
+        "amount_spent": 45.5,
+        "country": "Italy",
+        "loyalty_level": "Bronze"
+    },
+    {
+        "id": 8642,
+        "first_name": "Grace",
+        "last_name": "Taylor",
+        "email": "grace@example.com",
+        "signup_date": "2023-11-05T00:00:00+00:00",
+        "amount_spent": 300.25,
+        "country": "Netherlands",
+        "loyalty_level": "Silver"
+    }
+]

@@ -1,0 +1,11 @@
+id,first_name,last_name,email,signup_date,amount_spent,country_code
+1234,John,Doe,john@example.com,2023-11-15,250.50,US
+5678,Jane,Smith,jane.smith@example.com,2023-10-20,75.25,CA
+9012,Bob,Johnson,bob@invalid-email,2023-12-01,150.00,GB
+3456,Alice,Williams,alice@example.com,2023-09-05,5.99,US
+7890,Charlie,Brown,charlie@example.com,2023-11-30,500.75,DE
+2468,Diana,Wilson,diana@example.com,2023-08-15,1200.00,FR
+1357,Eve,Davis,eve@example.com,2023-12-10,45.50,IT
+9753,Frank,Miller,frank@example.com,2023-07-22,8.75,ES
+8642,Grace,Taylor,grace@example.com,2023-11-05,300.25,NL
+7531,Henry,Anderson,henry@example.com,2023-10-12,invalid_amount,AU
